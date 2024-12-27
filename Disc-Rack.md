@@ -1,0 +1,3 @@
+The **Disc Rack** can be used to store up to nine music discs. It can be placed on the ground or a wall.
+
+Music discs can be inserted by right clicking the desired slot with a music disc, returning any music disc previously present in that slot. Music discs can similarly be extracted by using an empty hand on the desired slot. If the disc rack is right clicked with a non-music disc item, or if an empty slot is right clicked with an empty hand, the block's GUI opens.
