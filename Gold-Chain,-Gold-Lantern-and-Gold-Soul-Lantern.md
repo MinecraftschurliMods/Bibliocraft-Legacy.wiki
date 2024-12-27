@@ -1,0 +1,1 @@
+The **Gold Chain**, **Gold Lantern** and **Gold Soul Lantern** are gold variants of the vanilla chain, lantern and soul lantern. They behave exactly like their vanilla counterparts.
