@@ -1,6 +1,7 @@
-- [Home](Home)
+- [Home](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki)
 - Blocks
-  - [Bookcase](Bookcase)
+  - [Bookcase](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Bookcase)
+  - [Fancy Armor Stand](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Armor-Stand)
   - TODO
 - Items
   - TODO
