@@ -1,0 +1,1 @@
+The **Plumb Line** is a tool used for measuring altitude drops, e.g. in caves. Right clicking any non-top face of a block will measure the vertical distance from the air block to the next solid block. It will not consider blocks without a collision shape, such as grass, torches or - notably - fluids.
