@@ -1,0 +1,1 @@
+The **Dinner Plate** holds up to a stack of food items. Right click it four times to eat one item off it. Right click it with a food item when empty to insert new food.
