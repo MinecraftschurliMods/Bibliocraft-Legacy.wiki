@@ -1,7 +1,15 @@
 - [Home](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki)
 - Blocks
   - [Bookcase](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Bookcase)
+  - [Display Case](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Display-Case)
   - [Fancy Armor Stand](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Armor-Stand)
+  - [Fancy Crafter](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Crafter)
+  - [Label](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Label)
+  - [Potion Shelf](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Potion-Shelf)
+  - [Seat and Seat Back](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Seat-and-Seat-Back)
+  - [Shelf](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Shelf)
+  - [Table](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Table)
+  - [Tool Rack](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Tool-Rack)
   - TODO
 - Items
   - TODO
