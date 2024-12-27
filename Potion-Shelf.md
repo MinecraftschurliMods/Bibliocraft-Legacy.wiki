@@ -1,0 +1,3 @@
+**Potion Shelves** can be used to store up to 12 potions and other bottle-like items, which will be displayed in their corresponding slot. Only one item can be stored in a slot, even for stackable items such as glass bottles. Potion shelves come in all wood types.
+
+The potion shelf can be used in-world. Right-click with an accepted item to add the item to the aimed-at slot, returning any item that may already have been present in that slot. Right-click with an empty hand or non-accepted item to grab the item from the aimed-at slot. Right-click the wooden parts of the shelf, or with an empty hand or non-accepted item on an empty slot, to open the GUI.
