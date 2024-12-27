@@ -1,4 +1,4 @@
-The **bookcase** is a block that allows you to store up to 16 books and book-like items. It will be shown visually which slots the books sit in. Bookcases come in all wood variants.
+The **Bookcase** is a block that allows you to store up to 16 books and book-like items. It will be shown visually which slots the books sit in. Bookcases come in all wood variants.
 
 Bookcases can be used in enchanting. Every book sitting in the bookcase will contribute 1/8 enchanting power. This means that a half-filled bookcase will count as 1 bookshelf, and a full bookcase will count as 2 bookshelves.
 
