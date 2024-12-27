@@ -1,6 +1,6 @@
 The **Stockroom Catalog** is a powerful item for organization. It can be used to show and search the contents of any container that has been added.
 
-Add a container by shift-right clicking it. Remove a container by shift-right clicking it again.
+Add a container by shift-right clicking it with the catalog. Remove a container by shift-right clicking it with the catalog again.
 
 Right click to open the catalog. You will see all items in registered containers (provided those are loaded, i.e. you're near enough). By default, they will be sorted ascending by name. Sorting can be toggled to descending by name, ascending by count and descending by count using the button at the top right. Items can also be located using the Locate button at the right, which will mark all containers containing that item with particles.
 
