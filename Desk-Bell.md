@@ -1,0 +1,1 @@
+The **Desk Bell** is a simple block that plays a ding sound when right clicked. It can also be activated using redstone, which will play the ding sound as well.
