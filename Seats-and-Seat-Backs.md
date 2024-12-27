@@ -1,0 +1,3 @@
+**Seats** are chair-like blocks that can be sat on by right-clicking them. When sitting on a seat, press Shift to get up, similar to a boat or minecart. Seats come in all wood variants, each of which has 16 variants for all wool colors.
+
+A **Seat Back** can be placed on a seat. Any seat back may be placed on any seat, allowing you to mix and match them as you like. Seat backs come in five types: small, raised, flat, tall, and fancy; they differ only in appearance and crafting recipe.
