@@ -1,0 +1,3 @@
+**Display Cases** are used to hold and display a single item. They come in all wood variants, each of which has 16 variants for all wool colors, and can be placed on either the ground or a wall.
+
+Right click an open case with an item to insert the item. Right click again with another item to swap the item, or with an empty hand to take the item. Shift-right click the case to close it (which will prevent item interactions), and right click it again to open it. If the case is empty, right clicking with an empty hand will also close the case.
