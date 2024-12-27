@@ -1,0 +1,1 @@
+The **Slotted Book** is a book that looks like a written book, but contains a slot. It can be used to easily hide your valuables in a bookcase or similar container.
