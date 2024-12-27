@@ -1,0 +1,3 @@
+Fancy Armor Stands are block variants of the vanilla armor stands. They come in all wood variants, plus a special iron variant.
+
+In addition to the armor stand's contents, the GUI also shows the currently worn armor for easy swapping. They can also be used without the GUI by shift-right clicking them with an armor piece, which will swap the relevant armor piece with the one already on the fancy armor stand (if applicable).
