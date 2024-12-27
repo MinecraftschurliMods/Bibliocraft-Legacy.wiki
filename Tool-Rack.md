@@ -1,0 +1,3 @@
+**Tool Racks** are used to store up to 4 tools, which will be shown in their respective slots. Tool racks come in all wood types.
+
+For pack developers, the list of accepted items is controlled by the `bibliocraft:tool_rack_tools` item tag. By default, it will contain all tools in the `#c:tools` item tag, including swords, axes, pickaxes, shovels, hoes, bows, fishing rods, and also modded tools such as Farmer's Delight's knives or Mekanism's configurator. If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
