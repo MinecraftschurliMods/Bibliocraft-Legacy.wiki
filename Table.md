@@ -1,0 +1,5 @@
+**Tables** are decorative blocks that work very nice in conjunction with seats. They can hold one item, which will be displayed as laying on top. Tables will connect to neighboring tables, allowing you to create tables that are multiple blocks long or wide.
+
+Maps placed on tables will use a special display method: they will show their contents. However, they will not connect to other tables also holding maps.
+
+Additionally, tables can hold a carpet decoration, which will drape over the sides. Carpets can be added by right-clicking any side of the table with the corresponding item, or by right-clicking on the top of the table when it already holds another item. Swapping a carpet works similarly, removing a carpet only works on the sides or when the table does not hold another item. Only wool carpets may be used, moss carpets or other modded carpets are not allowed.
