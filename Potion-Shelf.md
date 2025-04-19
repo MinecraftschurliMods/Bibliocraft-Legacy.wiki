@@ -2,4 +2,55 @@
 
 The potion shelf can be used in-world. Right-click with an accepted item to add the item to the aimed-at slot, returning any item that may already have been present in that slot. Right-click with an empty hand or non-accepted item to grab the item from the aimed-at slot. Right-click the wooden parts of the shelf, or with an empty hand or non-accepted item on an empty slot, to open the GUI.
 
-For pack developers, the list of accepted items is controlled by the `bibliocraft:potion_shelf_potions` item tag. By default, it will contain potions, splash potions, lingering potions, glass bottles, experience bottles, honey bottles, and dragon's breath. If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
+## Compatibility
+
+For pack developers, the list of accepted items is controlled by the `bibliocraft:potion_shelf_potions` item tag. By default, it will contain the following items:
+
+- Minecraft: Potions, Splash Potions, Lingering Potions, Glass Bottle, Experience Bottle, Honey Bottle, Ominous Bottle, Dragon's Breath
+- Various bottled food/drink items from Farmer's Delight and the following add-ons:
+  - Ars Delight
+  - Berries & Cherries Delight
+  - Corn Delight
+  - Crabber's Delight
+  - End's Delight
+  - Ender's Delight
+  - Expanded Delight
+  - Extra Delight
+  - Fright's Delight
+  - Fruits Delight
+  - Gobber Delight
+  - Pineapple Delight
+  - Rustic Delight
+  - Seed Delight
+  - Ube's Delight
+  - Vampire's Delight
+- Apothic Enchanting: Infused Dragon's Breath
+- Aquaculture: Message in a Bottle
+- Ars Additions: Jar of XP
+- Ars Nouveau: Jar of Light, Jar of Void, Potion Flasks
+- Bumblezone: Royal Jelly Bottle, Sugar Water Bottle
+- Cataclysm: Sandstorm in a Bottle
+- Corail Tombstone: Essence of Undeath
+- Create: Builder's Tea
+- EnderIO: Soul Vials
+- Evilcraft: Biome Extract Bottle, Poison Bottle, Weather Container
+- Forbidden Arcanus: Aureal Bottles, Test Tubes
+- Iron's Spells 'n Spellbooks: Blood Vial, Greater Healing Potion, Lightning Bottle
+- Mama's Merrymaking: Mint Bottle
+- Minecolonies: Magic Potion, various Large Bottles
+- Mystical Agriculture: Experience Capsule, Soul Jars
+- Nature's Aura: Aura Bottles, Bottle and Cork, Vacuum Bottle
+- Oh The Biomes We've Gone: Aloe Vera Juice, various Glow Bottles
+- Potion Bundles: Potion Bundles, Splash Potion Bundles, Lingering Potion Bundles
+- Productive Bees: Bee Bomb, Gene Samples, Milk Bottle
+- Productive Trees: Date Palm Juice
+- Railcraft: Creosote Bottle
+- Reliquary: Potions, Splash Potions, Lingering Potions, Angelheart Vial, Empty Potion Vial, Fertile Potion
+- Shrink: Shrink Bottle
+- Supplementaries: Lumisene Bottle
+- Time In A Bottle: Time in a Bottle
+- Tofucraft: various Soy Milk Bottles, various bottled foods/drinks
+- Twilight Forest: Fiery Blood, Fiery Tears, Potion Flasks
+- Vampirism: various Blood Bottles, various Holy Water Bottles, Daisy Tea, Oblivion Bottle, Oil Bottle, Orchid Tea, Pure Salt Water
+
+If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
