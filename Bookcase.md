@@ -4,4 +4,36 @@ Bookcases can be used in enchanting. Every book sitting in the bookcase will con
 
 If a Redstone Book is added to the bookcase, it will emit a redstone signal based on the slot the Redstone Book resides in. The first slot will emit no power, the second slot will emit a signal of strength 1, the third slot will emit a signal of strength 2, etc., and the last slot will emit a signal of 15.
 
-For pack developers, the list of accepted books is controlled by the `bibliocraft:bookcase_books` item tag. By default, it will contain all books accepted by a Chiseled Bookshelf (`#minecraft:bookshelf_books`) or a Lectern (`#minecraft:lectern_books`). If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
+## Compatibility
+
+For pack developers, the list of accepted books is controlled by the `bibliocraft:bookcase_books` item tag. By default, it will contain the following items:
+
+- All books in the `minecraft:bookshelf_books` and `minecraft:lectern_books` tags, notably:
+  - Various books from Minecraft and Bibliocraft themselves
+  - Ars Additions: Codex Entries
+  - Ars Elemental: Elemental Caster Tomes
+  - Ars Nouveau: Spell Books, Caster Tomes
+  - Apothic Enchanting: Tomes
+  - Computercraft: Printed Book
+  - Iron's Spells 'n Spellbooks: Spell Books
+  - Occultism: Various books
+- Various manuals and guide books from mods such as:
+  - Patchouli (and Patchouli-using guidebooks from other mods)
+  - Aether
+  - Akashic Tome
+  - Ars Nouveau
+  - Immersive Engineering
+  - Mahou Tsukai
+  - Modonomicon
+  - Securitycraft
+- Miscellaneous books:
+  - Chipped: Alchemy Book
+  - Cooking for Blockheads: Crafting Book, Recipe Book
+  - Corail Tombstone: various books
+  - FTB Quests: Quest Book
+  - Minecolonies: Ancient Tome
+  - Railcraft: Routing Table Book
+  - Silent Gear: Blueprint Book
+  - Spice of Life Carrot Edition: Food Book
+
+If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
