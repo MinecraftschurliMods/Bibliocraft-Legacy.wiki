@@ -10,7 +10,7 @@
   - [Fancy Crafter](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Crafter)
   - [Fancy Clock and Grandfather Clock](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Clock-and-Grandfather-Clock)
   - [Fancy Lamp and Fancy Lantern](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Lamp-and-Fancy-Lantern)
-  - [Fancy Signs](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Signs)
+  - [Fancy Sign](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Fancy-Sign)
   - [Gold Chain, Gold Lantern and Gold Soul Lantern](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Gold-Chain,-Gold-Lantern-and-Gold-Soul-Lantern)
   - [Label](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Label)
   - [Potion Shelf](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Potion-Shelf)
