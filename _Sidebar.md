@@ -14,11 +14,13 @@
   - [Gold Chain, Gold Lantern and Gold Soul Lantern](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Gold-Chain,-Gold-Lantern-and-Gold-Soul-Lantern)
   - [Label](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Label)
   - [Potion Shelf](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Potion-Shelf)
+  - [Printing Table](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Printing-Table)
   - [Seat and Seat Back](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Seat-and-Seat-Back)
   - [Shelf](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Shelf)
   - [Sword Pedestal](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Sword-Pedestal)
   - [Table](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Table)
   - [Tool Rack](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Tool-Rack)
+  - [Typewriter](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Typewriter)
 - Items
   - [Clipboard](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Clipboard)
   - [Lock and Key](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/wiki/Lock-and-Key)
