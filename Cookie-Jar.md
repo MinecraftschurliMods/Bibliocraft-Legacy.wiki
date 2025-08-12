@@ -1,4 +1,4 @@
-The **Cookie Jar** is a block used to store items. Non-cookie items stored in it will visually camouflage as cookies, making it ideal to use it as a hidden item storage. The jar's lid will disappear when opened, similar to how a chest or a barrel open visually. A redstone signal of 15 will also be emitted if the jar is currently open.
+The **Cookie Jar** is a block used to store items. Non-cookie items stored in it will visually camouflage as cookies, making it ideal to use it as a hidden item storage. The jar's lid will disappear when opened, similar to how a chest or a barrel open visually. A redstone signal of 15 will also be emitted if the jar is currently open. The redstone signal is "weak", similar to e.g. the chest fill status, meaning it will only be picked up by a comparator.
 
 ## Compatibility
 
