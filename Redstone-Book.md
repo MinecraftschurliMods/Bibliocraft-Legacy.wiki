@@ -1,1 +1,1 @@
-The **Redstone Book** is an item that looks like a written book. When placed in a bookcase, it causes that bookcase to emit a redstone signal. See the bookcase page for more information.
+The **Redstone Book** is an item that looks like a written book. When placed in a bookcase, it causes that bookcase to emit a redstone signal. The redstone signal is "weak", similar to e.g. the chest fill status, meaning it will only be picked up by a comparator. See the bookcase page for more information.
