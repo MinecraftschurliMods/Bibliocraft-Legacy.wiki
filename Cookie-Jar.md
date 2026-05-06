@@ -21,9 +21,11 @@ For pack developers, the list of cookie items is controlled by the `bibliocraft:
   - Ube's Delight
   - Vampire's Delight
 - Ars Nouveau: Source Berry Roll
+- Auroral: Frosted Cookies
 - Create: Sweet Roll
 - Expanded Delight: Sweet Rolls
 - Mama's Merrymaking: various cookies
+- Pantry for Blockheads: Fortune Cookie
 - Tofucraft: Tofu Cookie
 
-If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
+This list may not be complete, as we tend to forget to update this list sometimes. If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
