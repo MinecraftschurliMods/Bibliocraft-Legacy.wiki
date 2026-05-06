@@ -22,6 +22,7 @@ For pack developers, the list of accepted books is controlled by the `bibliocraf
   - Aether
   - Akashic Tome
   - Ars Nouveau
+  - Auroral
   - Immersive Engineering
   - Mahou Tsukai
   - Modonomicon
@@ -36,4 +37,4 @@ For pack developers, the list of accepted books is controlled by the `bibliocraf
   - Silent Gear: Blueprint Book
   - Spice of Life Carrot Edition: Food Book
 
-If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
+This list may not be complete, as we tend to forget to update this list sometimes. If you want to see an item added by default, feel free to open an [issue](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy/issues).
